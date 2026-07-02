@@ -1,0 +1,143 @@
+:root{
+    --mainColor: #222121;
+    --secondColor: #e5e5e5;
+    --thirdColor: #A8F24D;
+    --fourthColor: #e5e5e5b7;
+}
+
+*{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 0;
+}
+
+body{
+    background-color: var(--secondColor);
+}
+
+header{
+    background-color: var(--mainColor);
+    display: flex;
+    justify-content: space-evenly;
+    font-weight: 700;
+    padding: 3em 0.5em;
+}
+
+.mainLinks{
+    background-color: var(--mainColor);
+    border: none;
+    font-weight: 500;
+    font-size: 1rem;
+    color: var(--secondColor);
+}
+
+.mainLinks:hover{
+    text-decoration:underline;
+    cursor: pointer;
+}
+
+.apiKeycontainer{
+    position: relative;
+    top: 70%; background-color: aqua;
+}
+
+.apiKeySpace{
+    background-color: var(--mainColor);
+    position: absolute;
+    left: 8%;
+    border-radius: 15px;
+    height: 7em;
+    width: 24em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.apiKeycontainer_txt{
+    width: 85%;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.containerRequirementOut{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background-color: var(--mainColor); 
+    box-shadow: 1.5px 1.5px 2px 1px #000000;
+    border-radius: 25px;
+    padding: 2em 3em;
+    margin-top: 3em;
+    color: var(--secondColor);
+}
+
+.requirement_title{
+    color: var(--secondColor);
+    text-decoration: underline;
+}
+
+.containerRequirement{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.3em;
+    text-align: left;
+}
+
+.containerRequirementInfo{
+    display: flex;
+    flex-direction: column;
+}
+
+.requirement_txt{
+    height: 1.5em;
+    font-size: 0.8rem;
+    margin-top: 0.5em;
+    margin-bottom: 0.3em;
+}
+
+.requirement_numberq{
+    width: 3em;
+    background-color: var(--fourthColor);
+    border: none;
+    border-radius: 10px;
+    padding: 0.4em;
+}
+
+.requirement_txtArea{
+    width: 25em;
+    height: 27em;
+    background-color: var(--fourthColor);
+    border: none;
+    border-radius: 10px;
+    padding: 0.4em;
+}
+
+.requirement_input{
+    width: 22em;
+    background-color: var(--fourthColor);
+    border: none;
+    border-radius: 10px;
+    padding: 0.4em;
+}
+
+.requirement_btn{
+    width: 7em;
+    color: var(--mainColor);
+    background-color: var(--secondColor);
+    padding: 1em;
+    border-radius: 8px;
+    font-weight: 700;
+}
+
+.requirement_btn:hover{
+    background-color: var(--thirdColor);
+}
+
+#usePageLink, #useVideoLink{
+    display: none;
+}

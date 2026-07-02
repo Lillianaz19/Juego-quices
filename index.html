@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <button class="mainLinks" id="btnAddText">Add text</button>
+        <button class="mainLinks" id="btnAddPageLink">Add page link</button>
+        <button class="mainLinks" id="btnAddVideoLink">Add video link</button>
+    </header>
+    <main>
+        <div class="apiKeycontainer">
+            <div class="apiKeySpace">
+                <h4>Add your API KEY</h4>
+                <input type="text" class="apiKeycontainer_txt" id="apiKeycontainer_txt" value="">
+            </div>
+        </div>
+        <div class="container">
+            <div class="containerRequirementOut" id="useText">
+                <h3 class="requirement_title">Add text</h3>
+                <div class="containerRequirement">
+                    <div class="containerRequirementInfo">
+                        <label class="requirement_txt" for="requirement_useText_numberq">Number of questions</label>
+                        <input type="number" class="requirement_numberq" id="requirement_useText_numberq" value="5">
+                        
+                        <label class="requirement_txt" for="requirement_txt_dificultyMenu">Dificulty</label>
+                        <select id="requirement_txt_dificultyMenu">
+                            <option value="Easy">Easy</option>
+                            <option value="Normal" selected>Normal</option>
+                            <option value="Hard">Hard</option>
+                        </select>
+                        
+                        <label class="requirement_txt" for="useTxt_txtArea">Text</label>
+                        <textarea name="useTxt_txtArea" class="requirement_txtArea" id="useTxt_txtArea" required></textarea>
+                    </div>
+                    <button class="requirement_btn" id="requirement_btn_txt">Start</button>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="general.js"></script>
+    <script src="conexion.js"></script>
+    <script src="useText.js"></script>
+</body>
+</html>
